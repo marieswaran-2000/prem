@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sorry My Love ❤️</title>
+    <style>
+        body {
+            text-align: center;
+            background: linear-gradient(to right, hsl(288, 79%, 46%), #bb0bbe);
+            font-family: Arial;
+            color: #efe8f0;
+            padding-top: 100px;
+        }
+        input, button {
+            padding: 10px;
+            margin: 10px;
+            border-radius: 10px;
+            border: none;
+        }
+        button {
+            background-color: rgb(67, 6, 54);
+            color: hwb(329 18% 8%);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Enter Your Name ❤️</h1>
+    <input type="text" id="name" placeholder="Type your beautiful name">
+    <br>
+    <button onclick="showMessage()">Click Here</button>
+
+    <h2 id="message"></h2>
+
+    <script>
+        function showMessage() {
+            var name = document.getElementById("name").value;
+            if(name !== "") {
+                document.getElementById("message").innerHTML =
+                "I am really sorry " + name + " ❤️ One Chance Gunduus plss 💕";
+            } else {
+                alert("Please enter your name ❤️");
+            }
+        }
+    </script>
+
+</body>
+</html>
